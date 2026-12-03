@@ -24,6 +24,9 @@ jobs:
       - name: Run application
         run: python app.py
 
+      - name: Print Python Version
+        run: python --version
+
       # Step 4: Optional: Echo success message
       - name: Build Success
         run: echo "CI Pipeline executed successfully!"
